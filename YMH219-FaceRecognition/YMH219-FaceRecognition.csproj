@@ -9,6 +9,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+<<<<<<< HEAD
   <ItemGroup>
     <PackageReference Include="OpenCvSharp4" Version="4.14.0.20261127" />
     <PackageReference Include="OpenCvSharp4.Extensions" Version="4.14.0.20261127" />
@@ -22,4 +23,6 @@
     </None>
   </ItemGroup>
 
+=======
+>>>>>>> c3495a4e63556bb1d2e18729aad0868a1e9b6ce5
 </Project>

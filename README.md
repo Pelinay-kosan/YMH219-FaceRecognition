@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # YMH219-FaceRecognition — OpenCV ile Yüz Algılama ve Tanıma
 
 Bu proje, YMH 219 Nesne Tabanlı Programlama dersi kapsamında C# ve Windows Forms üzerinde OpenCV tabanlı yüz algılama ve yerel örnek küme üzerinden temel yüz tanıma demonstrasyonu sunan bir masaüstü uygulamasıdır.
@@ -35,3 +36,6 @@ Bu proje, YMH 219 Nesne Tabanlı Programlama dersi kapsamında C# ve Windows For
 ## Öğrenci Bilgileri
 * **Ad Soyad:** Pelinay Koşan
 * **Öğrenci Numarası:** 250542002
+=======
+# YMH219-FaceRecognition
+>>>>>>> c3495a4e63556bb1d2e18729aad0868a1e9b6ce5

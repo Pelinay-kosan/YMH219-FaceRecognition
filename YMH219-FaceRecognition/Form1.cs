@@ -1,11 +1,15 @@
+<<<<<<< HEAD
 using OpenCvSharp;
 using OpenCvSharp.Extensions;
 using System.IO;
 
+=======
+>>>>>>> c3495a4e63556bb1d2e18729aad0868a1e9b6ce5
 namespace YMH219_FaceRecognition
 {
     public partial class Form1 : Form
     {
+<<<<<<< HEAD
         private PictureBox _pbGoruntu = null!;
         private Button _btnKamera = null!;
         private Button _btnGoruntuSec = null!;
@@ -271,3 +275,11 @@ namespace YMH219_FaceRecognition
         }
     }
 }
+=======
+        public Form1()
+        {
+            InitializeComponent();
+        }
+    }
+}
+>>>>>>> c3495a4e63556bb1d2e18729aad0868a1e9b6ce5
